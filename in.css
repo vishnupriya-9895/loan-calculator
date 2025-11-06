@@ -1,0 +1,20 @@
+
+.loan{
+  background-color: #0c4a6e;
+    height: 440px;
+    width: 387px;
+       margin-left: 544px;
+    margin-top: 122px;
+    padding: 20px;
+    border-radius: 10px;
+    
+ color: #f5f7fa;
+}
+.input1{
+width: 60%;
+    height: 27px;
+
+}
+.montly{
+    font-weight: 800;
+}
